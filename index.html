@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Photo Marked - Marcação de Fotos</title>
+  <title>projeto camera/checkist</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     * {
@@ -403,11 +403,11 @@
 <body>
   <div class="container">
     <header>
-      <h1>Photo Marked</h1>
+      <h1>projeto camera/checkist</h1>
       <p>Suas fotos marcadas com data e hora!</p>
     </header>
 
-    <nav class="tab-navigation" role="tablist" aria-label="Seções do Photo Marked">
+    <nav class="tab-navigation" role="tablist" aria-label="Seções do projeto camera/checkist">
       <button class="tab-button" id="camera-tab" role="tab" aria-selected="true" aria-controls="camera-panel">
         <i class="fas fa-camera" aria-hidden="true"></i> Fotos
       </button>
@@ -862,7 +862,7 @@
         const shareText = shareTextInput.value || "Minhas fotos";
         navigator.share({ 
           files, 
-          title: "Photo Marked", 
+          title: "projeto camera/checkist",
           text: shareText 
         }).catch(() => alert("Compartilhamento não suportado neste dispositivo."));
       } else {
